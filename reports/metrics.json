@@ -1,0 +1,61 @@
+{
+  "clients_in_source": 370,
+  "stable_clients_nonzero_ge_99pct": 327,
+  "cohort_clients_modelled": 120,
+  "analysis_window": "2013-01-01 to 2014-12-31 (hourly)",
+  "cohort_mean_total_kw": 39737.32089998714,
+  "cohort_peak_total_kw": 77506.06019757692,
+  "cohort_peak_timestamp": "2013-07-06 17:00:00",
+  "cohort_load_factor": 0.5126995334131234,
+  "cohort_energy_mwh_2013_2014": 696197.8621677747,
+  "weekday_peak_hour": 18,
+  "weekday_mean_kw_per_client": 331.4582860903121,
+  "weekend_mean_kw_per_client": 330.35645898611693,
+  "top10_stable_clients_share_of_load_pct": 55.191155804088524,
+  "test_window": "2014-11-01 to 2014-12-31",
+  "test_rows_client_hours": 175680,
+  "lightgbm_test": {
+    "model": "lightgbm",
+    "slice": "overall",
+    "mae_kw": 22.567667194996268,
+    "rmse_kw": 60.54758952643591,
+    "wape_pct": 7.242212877737397,
+    "smape_pct": 9.27409414819855,
+    "bias_pct": -0.44935470579864073
+  },
+  "seasonal_naive_168_test": {
+    "model": "seasonal_naive_168",
+    "slice": "overall",
+    "mae_kw": 29.625335863888218,
+    "rmse_kw": 86.29638069001483,
+    "wape_pct": 9.507096460032775,
+    "smape_pct": 11.326657691627853,
+    "bias_pct": 1.888633908378488
+  },
+  "seasonal_naive_24_test": {
+    "model": "seasonal_naive_24",
+    "slice": "overall",
+    "mae_kw": 29.42146477221187,
+    "rmse_kw": 90.51902072121662,
+    "wape_pct": 9.441671982049327,
+    "smape_pct": 12.760235225336505,
+    "bias_pct": 0.29792349507723914
+  },
+  "portfolio_level_test": {
+    "lightgbm": {
+      "mae_kw": 943.8613702432569,
+      "rmse_kw": 1931.1327419465654,
+      "wape_pct": 2.524129215228985,
+      "smape_pct": 2.6861047100444946,
+      "bias_pct": -0.44935470579864084
+    },
+    "seasonal_naive_168": {
+      "mae_kw": 1543.701734764817,
+      "rmse_kw": 3151.9372476135195,
+      "wape_pct": 4.128257359780826,
+      "smape_pct": 4.220528794749208,
+      "bias_pct": 1.8886339083784884
+    }
+  },
+  "best_iteration": 495
+}
